@@ -1,6 +1,0 @@
-{
-  "name": "Hitster",
-  "description": "Het ultieme muzikale tijdlijn- en geraden hits spel met bekende nummers en thema's.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
